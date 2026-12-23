@@ -1,0 +1,16 @@
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets.json
+*.log
+.DS_Store
+Thumbs.db
+__pycache__/
+*.sqlite3*
+*.exe
+*.o
+food
