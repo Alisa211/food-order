@@ -1,6 +1,6 @@
 # Food order
 
-A small ordering exercise in two languages. The [original C program](food.c) explores structs and console input. The [Python version](orders.py) adds checkout totals, input validation and SQLite storage with no third-party dependencies.
+This fork of [akshitamishraaa/food-order](https://github.com/akshitamishraaa/food-order) extends a C exercise with a Python CLI and automated tests. The [original C program](food.c) explores structs and console input. The [Python version](orders.py) adds checkout totals, input validation and SQLite storage with no third-party dependencies.
 
 ## Try it with Python 3
 
